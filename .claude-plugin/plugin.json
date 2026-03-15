@@ -1,0 +1,7 @@
+{
+  "name": "toast-it",
+  "version": "1.0.0",
+  "description": "Ruthlessly roast website UX, design, and content with hilarious AI-powered comedy personas. Uses Playwright for browser automation.",
+  "author": { "name": "ToastIt" },
+  "keywords": ["roast", "ux", "design", "comedy", "website-review", "playwright"]
+}
